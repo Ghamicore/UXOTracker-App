@@ -1,0 +1,9 @@
+{
+  "version": "0.1.0",
+  "build": 200,
+  "required": 0,
+  "notes": {
+    "ro": "Prima versiune publică: puncte cu poză și poziție GPS, notate și fără semnal, verificate de un admin.",
+    "en": "First public version: points with a photo and a GPS position, logged without signal too, reviewed by an admin."
+  }
+}

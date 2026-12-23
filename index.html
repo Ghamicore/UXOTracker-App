@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UXO Tracker pentru Android</title>
+<style>
+  body { margin: 0; background: #f2f2f3; color: #1d1f20; font: 18px/1.45 system-ui, sans-serif; }
+  .warning { background: #8c3a3a; color: #fff; padding: 16px; font-weight: 600; text-align: center; }
+  main { max-width: 34rem; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  p { margin: 8px 0; }
+  .detail { color: #424244; font-size: 16px; }
+  .get { display: block; margin: 24px 0 8px; padding: 18px; border-radius: 8px; background: #416180;
+    color: #fff; font-weight: 700; text-align: center; text-decoration: none; }
+  .get:focus-visible { outline: 3px solid #1d1f20; outline-offset: 3px; }
+  code { font-size: 14px; overflow-wrap: anywhere; }
+  li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<div class="warning">NU ATINGE! Marchează de la distanță și sună la 112 / ANRSPS.</div>
+<main>
+  <h1>UXO Tracker</h1>
+  <p class="detail">Jurnal de teren pentru Android. Versiunea 0.1.0, 23.12.2026.</p>
+  <p>Prima versiune publică: puncte cu poză și poziție GPS, notate și fără semnal, verificate de un admin.</p>
+  <a class="get" href="uxo-tracker.apk" download>Descarcă aplicația (58 MB)</a>
+  <h2>Cum o instalezi</h2>
+  <ol>
+    <li>Apasă butonul de mai sus și deschide fișierul descărcat.</li>
+    <li>Dacă telefonul întreabă, permite browserului să instaleze aplicații, apoi revino.</li>
+    <li>Apasă „Instalează”. La o versiune nouă, punctele de pe telefon rămân la locul lor.</li>
+  </ol>
+  <p class="detail"><strong>Dacă apare „Aplicația nu a fost instalată”, nu dezinstala încă aplicația veche.</strong>
+    Dezinstalarea șterge punctele și ciornele care nu au ajuns la server, inclusiv pe cele ale altor conturi folosite pe
+    acel telefon. Întreabă întâi adminul.</p>
+  <h2>In English</h2>
+  <p class="detail">Field journal for Android. Tap the button, open the file and allow the browser to install apps
+    if the phone asks. Points already on the phone stay there when you update. If the phone refuses the update, do not remove
+    the old app: unsent points would be lost. Ask the admin first.</p>
+  <h2>Verificare</h2>
+  <p class="detail">SHA-256 al fișierului: <code>fe45418afe0beddd80cc6b6e920cda8cc21eb47f130dae7d9673428f8d90705e</code></p>
+</main>
+</body>
+</html>
